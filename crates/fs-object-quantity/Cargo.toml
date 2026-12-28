@@ -1,0 +1,26 @@
+[package]
+name = "fs-object-quantity"
+description = "FreeSynergy: the quantity (an exact amount and the unit it is counted in, `250 GRM`) as a value kind of the object contract; it asks the unit to convert"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+publish = ["freesynergy"]
+keywords = ["quantity", "measure", "conversion"]
+categories = ["parser-implementations"]
+
+[dependencies]
+# The object contract: the kind implements `Kind`, the contract makes the object.
+fs-object = { version = "0.9.0", registry = "freesynergy" }
+fs-object-amount = { version = "0.1.0", registry = "freesynergy" }
+fs-object-unit = { version = "0.1.0", registry = "freesynergy" }
+serde = { version = "1", default-features = false, features = ["alloc"], optional = true }
+
+[features]
+default = []
+serde = ["dep:serde", "fs-object-amount/serde", "fs-object-unit/serde"]
+
+[dev-dependencies]
+serde_json = "1"
