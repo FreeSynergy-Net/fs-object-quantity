@@ -7,3 +7,4 @@
 - [ ] 28.12. The wasm32 check; the line for this crate in the wasm crate list of the release tool.
 - [ ] 28.12. Release 0.1.0 after the rows; the org repo and the allowed-sources line are made by their owners.
 - [ ] 28.12. Same host check as the amount (every Owner-sight record, not only masked ones).
+- [ ] 28.12. The kind stays shape-only on purpose: the Forms field that writes a quantity checks the unit code against the catalog of `fs-object-unit` (card to the Forms owner).
